@@ -1,0 +1,21 @@
+.navbar-nav .nav-link.active {
+   --bs-navbar-active-color: #f0f3f6;
+}
+
+.navbar-nav {
+    --bs-nav-link-color: #babec1;
+    --bs-nav-link-hover-color: #d9dee2;
+}
+
+.navbar-toggler {
+   --bs-navbar-toggler-border-color: rgb(252 252 252 / 39%);
+}
+
+.navbar-toggler:focus {
+   box-shadow: 0 0 0 var(--bs-navbar-toggler-focus-width) rgb(252 252 252 / 39%);
+}
+
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28252, 252, 252, 0.39%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e"); 
+}
